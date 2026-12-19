@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<title>Схема размещения концепта, направляющие не печатать</title>
+<rect width="1920" height="1080" fill="#1D2038"/>
+<g fill="#283050" stroke="#6688B1" stroke-width="2" stroke-dasharray="12 8">
+<rect x="72" y="72" width="1152" height="840"/><rect x="1272" y="72" width="576" height="396"/><rect x="1272" y="516" width="576" height="396"/></g>
+<g font-family="sans-serif" text-anchor="middle" fill="#A1FBE3" font-size="40">
+<text x="648" y="490">A · Основной вид</text><text x="1560" y="270">B · Второй вид</text><text x="1560" y="714">C · Деталь</text></g>
+<g font-family="sans-serif" text-anchor="middle" fill="#CDD8F1" font-size="26">
+<text x="648" y="540">1152 × 840</text><text x="1560" y="315">576 × 396</text><text x="1560" y="759">576 × 396</text></g>
+<rect x="72" y="960" width="276" height="48" fill="#090A13" stroke="#6688B1"/>
+<rect x="372" y="960" width="276" height="48" fill="#1D2038" stroke="#6688B1"/>
+<rect x="672" y="960" width="276" height="48" fill="#1C6767" stroke="#6688B1"/>
+<rect x="972" y="960" width="276" height="48" fill="#71463B" stroke="#6688B1"/>
+<rect x="1272" y="960" width="276" height="48" fill="#EA903F" stroke="#6688B1"/>
+<rect x="1572" y="960" width="276" height="48" fill="#9CBCB1" stroke="#6688B1"/>
+</svg>

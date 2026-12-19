@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="810" viewBox="0 0 1140 810">
+<title>Игрострой · Цветовые образцы из девяти работ</title>
+<rect width="1140" height="810" fill="#10131C"/>
+<g font-family="sans-serif" fill="#EBEFF7"><text x="24" y="41" font-size="24" font-weight="bold">Цвет по референсам</text><text x="1112" y="40" text-anchor="end" font-size="16">Игрострой   /   sRGB   /   1.1</text>
+<text x="24" y="94" font-size="18">01 Проход</text>
+<rect x="198" y="66" width="124" height="44" fill="#090A13" stroke="#373E50"/><text x="260" y="129" text-anchor="middle" font-family="monospace" font-size="16">#090A13</text>
+<rect x="330" y="66" width="124" height="44" fill="#1D2038" stroke="#373E50"/><text x="392" y="129" text-anchor="middle" font-family="monospace" font-size="16">#1D2038</text>
+<rect x="462" y="66" width="124" height="44" fill="#394671" stroke="#373E50"/><text x="524" y="129" text-anchor="middle" font-family="monospace" font-size="16">#394671</text>
+<rect x="594" y="66" width="124" height="44" fill="#6688B1" stroke="#373E50"/><text x="656" y="129" text-anchor="middle" font-family="monospace" font-size="16">#6688B1</text>
+<rect x="726" y="66" width="124" height="44" fill="#44C4B2" stroke="#373E50"/><text x="788" y="129" text-anchor="middle" font-family="monospace" font-size="16">#44C4B2</text>
+<rect x="858" y="66" width="124" height="44" fill="#A1FBE3" stroke="#373E50"/><text x="920" y="129" text-anchor="middle" font-family="monospace" font-size="16">#A1FBE3</text>
+<rect x="990" y="66" width="124" height="44" fill="#D91241" stroke="#373E50"/><text x="1052" y="129" text-anchor="middle" font-family="monospace" font-size="16">#D91241</text>
+<text x="24" y="176" font-size="18">02 Туман</text>
+<rect x="198" y="148" width="124" height="44" fill="#10232A" stroke="#373E50"/><text x="260" y="211" text-anchor="middle" font-family="monospace" font-size="16">#10232A</text>
+<rect x="330" y="148" width="124" height="44" fill="#1C6767" stroke="#373E50"/><text x="392" y="211" text-anchor="middle" font-family="monospace" font-size="16">#1C6767</text>
+<rect x="462" y="148" width="124" height="44" fill="#37A499" stroke="#373E50"/><text x="524" y="211" text-anchor="middle" font-family="monospace" font-size="16">#37A499</text>
+<rect x="594" y="148" width="124" height="44" fill="#9BFCE2" stroke="#373E50"/><text x="656" y="211" text-anchor="middle" font-family="monospace" font-size="16">#9BFCE2</text>
+<text x="24" y="258" font-size="18">03 Реклама</text>
+<rect x="198" y="230" width="124" height="44" fill="#320F26" stroke="#373E50"/><text x="260" y="293" text-anchor="middle" font-family="monospace" font-size="16">#320F26</text>
+<rect x="330" y="230" width="124" height="44" fill="#AB2446" stroke="#373E50"/><text x="392" y="293" text-anchor="middle" font-family="monospace" font-size="16">#AB2446</text>
+<rect x="462" y="230" width="124" height="44" fill="#F8454D" stroke="#373E50"/><text x="524" y="293" text-anchor="middle" font-family="monospace" font-size="16">#F8454D</text>
+<rect x="594" y="230" width="124" height="44" fill="#FECD60" stroke="#373E50"/><text x="656" y="293" text-anchor="middle" font-family="monospace" font-size="16">#FECD60</text>
+<text x="24" y="340" font-size="18">04 Вывески</text>
+<rect x="198" y="312" width="124" height="44" fill="#0D121C" stroke="#373E50"/><text x="260" y="375" text-anchor="middle" font-family="monospace" font-size="16">#0D121C</text>
+<rect x="330" y="312" width="124" height="44" fill="#97273A" stroke="#373E50"/><text x="392" y="375" text-anchor="middle" font-family="monospace" font-size="16">#97273A</text>
+<rect x="462" y="312" width="124" height="44" fill="#FFEFDC" stroke="#373E50"/><text x="524" y="375" text-anchor="middle" font-family="monospace" font-size="16">#FFEFDC</text>
+<text x="24" y="422" font-size="18">05 Остановка</text>
+<rect x="198" y="394" width="124" height="44" fill="#181C38" stroke="#373E50"/><text x="260" y="457" text-anchor="middle" font-family="monospace" font-size="16">#181C38</text>
+<rect x="330" y="394" width="124" height="44" fill="#305491" stroke="#373E50"/><text x="392" y="457" text-anchor="middle" font-family="monospace" font-size="16">#305491</text>
+<rect x="462" y="394" width="124" height="44" fill="#51DDFF" stroke="#373E50"/><text x="524" y="457" text-anchor="middle" font-family="monospace" font-size="16">#51DDFF</text>
+<text x="24" y="504" font-size="18">06 Цех</text>
+<rect x="198" y="476" width="124" height="44" fill="#1F252C" stroke="#373E50"/><text x="260" y="539" text-anchor="middle" font-family="monospace" font-size="16">#1F252C</text>
+<rect x="330" y="476" width="124" height="44" fill="#424A50" stroke="#373E50"/><text x="392" y="539" text-anchor="middle" font-family="monospace" font-size="16">#424A50</text>
+<rect x="462" y="476" width="124" height="44" fill="#81888A" stroke="#373E50"/><text x="524" y="539" text-anchor="middle" font-family="monospace" font-size="16">#81888A</text>
+<rect x="594" y="476" width="124" height="44" fill="#CDC5AF" stroke="#373E50"/><text x="656" y="539" text-anchor="middle" font-family="monospace" font-size="16">#CDC5AF</text>
+<rect x="726" y="476" width="124" height="44" fill="#E5862E" stroke="#373E50"/><text x="788" y="539" text-anchor="middle" font-family="monospace" font-size="16">#E5862E</text>
+<rect x="858" y="476" width="124" height="44" fill="#FFF4CC" stroke="#373E50"/><text x="920" y="539" text-anchor="middle" font-family="monospace" font-size="16">#FFF4CC</text>
+<text x="24" y="586" font-size="18">07 Канал</text>
+<rect x="198" y="558" width="124" height="44" fill="#0F151C" stroke="#373E50"/><text x="260" y="621" text-anchor="middle" font-family="monospace" font-size="16">#0F151C</text>
+<rect x="330" y="558" width="124" height="44" fill="#26333A" stroke="#373E50"/><text x="392" y="621" text-anchor="middle" font-family="monospace" font-size="16">#26333A</text>
+<rect x="462" y="558" width="124" height="44" fill="#526765" stroke="#373E50"/><text x="524" y="621" text-anchor="middle" font-family="monospace" font-size="16">#526765</text>
+<rect x="594" y="558" width="124" height="44" fill="#9CBCB1" stroke="#373E50"/><text x="656" y="621" text-anchor="middle" font-family="monospace" font-size="16">#9CBCB1</text>
+<rect x="726" y="558" width="124" height="44" fill="#EA903F" stroke="#373E50"/><text x="788" y="621" text-anchor="middle" font-family="monospace" font-size="16">#EA903F</text>
+<rect x="858" y="558" width="124" height="44" fill="#FFE6AB" stroke="#373E50"/><text x="920" y="621" text-anchor="middle" font-family="monospace" font-size="16">#FFE6AB</text>
+<text x="24" y="668" font-size="18">08 Печи</text>
+<rect x="198" y="640" width="124" height="44" fill="#192444" stroke="#373E50"/><text x="260" y="703" text-anchor="middle" font-family="monospace" font-size="16">#192444</text>
+<rect x="330" y="640" width="124" height="44" fill="#354969" stroke="#373E50"/><text x="392" y="703" text-anchor="middle" font-family="monospace" font-size="16">#354969</text>
+<rect x="462" y="640" width="124" height="44" fill="#7287A0" stroke="#373E50"/><text x="524" y="703" text-anchor="middle" font-family="monospace" font-size="16">#7287A0</text>
+<rect x="594" y="640" width="124" height="44" fill="#F54430" stroke="#373E50"/><text x="656" y="703" text-anchor="middle" font-family="monospace" font-size="16">#F54430</text>
+<text x="24" y="750" font-size="18">09 Комната</text>
+<rect x="198" y="722" width="124" height="44" fill="#161019" stroke="#373E50"/><text x="260" y="785" text-anchor="middle" font-family="monospace" font-size="16">#161019</text>
+<rect x="330" y="722" width="124" height="44" fill="#392733" stroke="#373E50"/><text x="392" y="785" text-anchor="middle" font-family="monospace" font-size="16">#392733</text>
+<rect x="462" y="722" width="124" height="44" fill="#71463B" stroke="#373E50"/><text x="524" y="785" text-anchor="middle" font-family="monospace" font-size="16">#71463B</text>
+<rect x="594" y="722" width="124" height="44" fill="#CB7856" stroke="#373E50"/><text x="656" y="785" text-anchor="middle" font-family="monospace" font-size="16">#CB7856</text>
+<rect x="726" y="722" width="124" height="44" fill="#FFE1BC" stroke="#373E50"/><text x="788" y="785" text-anchor="middle" font-family="monospace" font-size="16">#FFE1BC</text>
+</g></svg>
